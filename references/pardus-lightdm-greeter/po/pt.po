@@ -1,0 +1,263 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Hugo Carvalho <hugokarvalho@hotmail.com>, 2022, 2023, 2024, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-25 13:38+0000\n"
+"PO-Revision-Date: 2025-09-30 14:37+0100\n"
+"Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.7\n"
+
+#: data/main.ui:208
+msgid "username"
+msgstr "nome de utilizador"
+
+#: data/main.ui:218
+msgid "show"
+msgstr "mostrar"
+
+#: data/main.ui:225 data/main.ui:435
+msgid "Username"
+msgstr "Nome de utilizador"
+
+#: data/main.ui:234
+msgid "edit"
+msgstr "editar"
+
+#: data/main.ui:291
+msgid "Password"
+msgstr "Palavra-passe"
+
+#: data/main.ui:357 src/module/gtkwindow.py:213 src/module/gtkwindow.py:216
+msgid "Login"
+msgstr "Entrar"
+
+#: data/main.ui:454
+msgid "New Password"
+msgstr "Nova palavra-passe"
+
+#: data/main.ui:473
+msgid "New Password Again"
+msgstr "Reintroduzir a nova palavra-passe"
+
+#: data/main.ui:491 data/main.ui:634 data/main.ui:742 data/main.ui:849
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: data/main.ui:507
+msgid "Change Password"
+msgstr "Alterar palavra-passe"
+
+#: data/main.ui:536
+msgid "Your password has expired."
+msgstr "A sua palavra-passe expirou."
+
+#: data/main.ui:552
+msgid "Hata Mesajı"
+msgstr "Hata Mesajı"
+
+#: data/main.ui:597
+msgid "<big>RESTART</big>"
+msgstr "<big>REINICIAR</big>"
+
+#: data/main.ui:613
+msgid ""
+"Are you sure you want to close all programs \n"
+"and restart the computer ?"
+msgstr ""
+"Fechar todos os programas \n"
+"e reiniciar o computador ?"
+
+#: data/main.ui:650
+msgid "Restart"
+msgstr "Reiniciar"
+
+#: data/main.ui:705
+msgid "<big>POWER OFF</big>"
+msgstr "<big>DESLIGAR</big>"
+
+#: data/main.ui:721
+msgid ""
+"Are you sure you want to close all programs \n"
+"and power off the computer ?"
+msgstr ""
+"Fechar todos os programas \n"
+"e desligar o computador ?"
+
+#: data/main.ui:758
+msgid "Power Off"
+msgstr "Desligar"
+
+#: data/main.ui:813
+msgid "<big>SLEEP</big>"
+msgstr "<big>SUSPENDER</big>"
+
+#: data/main.ui:829
+msgid "Are you sure you want to sleep the computer ?"
+msgstr "Suspender o computador ?"
+
+#: data/main.ui:865 data/main.ui:1748
+msgid "Sleep"
+msgstr "Suspender"
+
+#: data/main.ui:1350
+msgid "Keyboard Layout"
+msgstr "Disposição do teclado"
+
+#: data/main.ui:1462
+msgid "Session"
+msgstr "Sessão"
+
+#: data/main.ui:1562
+msgid "Virtual keyboard"
+msgstr "Teclado virtual"
+
+#: data/main.ui:1634
+msgid "Shutdown"
+msgstr "Desligar"
+
+#: data/main.ui:1691
+msgid "Reboot"
+msgstr "Reiniciar"
+
+#: src/module/gtkwindow.py:210
+msgid "Unlock"
+msgstr "Desbloquear"
+
+#: src/module/keyboard.py:119
+msgid "Default"
+msgstr "Predefinido"
+
+#: src/module/lightdm.py:176
+msgid "Invalid session : {}"
+msgstr "Sessão inválida : {}"
+
+#: src/module/lightdm.py:182
+msgid "Failed to start session: {}"
+msgstr "Erro ao iniciar sessão: {}"
+
+#: src/module/lightdm.py:191
+msgid "Authentication failed: {}"
+msgstr "Erro de autenticação: {}"
+
+#: src/module/lightdm.py:251 src/msgs.py:3
+msgid "Failed to reboot system"
+msgstr "Erro ao reiniciar o sistema"
+
+#: src/module/lightdm.py:258
+msgid "Failed to sleep system"
+msgstr "Erro ao suspender o sistema"
+
+#: src/module/lightdm.py:265 src/msgs.py:2
+msgid "Failed to shutdown system"
+msgstr "Erro ao desligar o sistema"
+
+#: src/module/network.py:7
+msgid "Loading..."
+msgstr "A carregar..."
+
+#: src/module/network.py:55
+msgid "No network connection"
+msgstr "Sem ligação à rede"
+
+#: src/module/network.py:58
+msgid "Network is not available"
+msgstr "A rede não está disponível"
+
+#: src/module/network.py:70
+msgid ""
+"Local IP:\n"
+"{}"
+msgstr ""
+"IP local:\n"
+"{}"
+
+#: src/module/network.py:73
+msgid ""
+"WAN IP:\n"
+"- {}"
+msgstr ""
+"IP WAN:\n"
+"- {}"
+
+#: src/msgs.py:4
+msgid "Place your right index finger on the fingerprint reader"
+msgstr "Coloque o seu dedo indicador direito sobre o leitor de impressões digitais"
+
+#: src/msgs.py:5
+msgid "Place your left index finger on the fingerprint reader"
+msgstr "Coloque o seu dedo indicador esquerdo sobre o leitor de impressões digitais"
+
+#: src/wifi/widget.py:56
+msgid "Connecting..."
+msgstr "A ligar..."
+
+#: src/wifi/widget.py:109 src/wifi/widget.py:172
+msgid "Connect"
+msgstr "Ligar"
+
+#: src/wifi/widget.py:113
+msgid "Forget"
+msgstr "Esquecer"
+
+#: src/wifi/widget.py:122
+msgid "Go Back"
+msgstr "Voltar"
+
+#: src/wifi/widget.py:162
+msgid "<b>SSID:</b> {}"
+msgstr "<b>SSID:</b> {}"
+
+#: src/wifi/widget.py:164
+msgid "<b>Security:</b>{}"
+msgstr "<b>Segurança:</b>{}"
+
+#: src/wifi/widget.py:166
+msgid "<b>Signal:</b> %{}"
+msgstr "<b>Sinal:</b> %{}"
+
+#: src/wifi/widget.py:169
+msgid "Disconnect"
+msgstr "Desligar"
+
+#: src/wifi/widget.py:272
+msgid "Connected"
+msgstr "Ligado"
+
+#: src/wifi/widget.py:274
+msgid "Saved"
+msgstr "Guardada"
+
+#: src/wifi/widget.py:276
+msgid "Insecured"
+msgstr "Insegura"
+
+#: src/wifi/widget.py:278
+msgid "Unsupported"
+msgstr "Sem suporte"
+
+#, fuzzy
+#~ msgid "page_restart"
+#~ msgstr "Reiniciar"
+
+#~ msgid "page_sleep"
+#~ msgstr "page_sleep"
+
+#~ msgid "login as root is blocked"
+#~ msgstr "iniciar sessão como root está bloqueado"
+
+#~ msgid "Num"
+#~ msgstr "Num"
+
+#~ msgid "Caps"
+#~ msgstr "Caps"

@@ -1,0 +1,281 @@
+/* ==========================================================================
+   WALLPAPER PAGE STYLES - GNOME Control Center Style
+   ========================================================================== */
+
+/* Background flowbox styling */
+.background-flowbox {
+    background: none;
+}
+
+.background-flowbox>flowboxchild {
+    background: none;
+    border-radius: 9px;
+}
+
+.background-flowbox>flowboxchild:hover {
+    background: none;
+}
+
+.background-flowbox>flowboxchild:selected {
+    background: none;
+}
+
+/* Background thumbnail styling */
+.background-thumbnail {
+    border-radius: 6px;
+    background: none;
+}
+
+.background-thumbnail:hover {
+    background: none;
+}
+
+/* Wallpaper thumbnail */
+.wallpaper-thumbnail {
+    background: none;
+    border: none;
+    border-radius: 6px;
+    min-width: 160px;
+    min-height: 120px;
+}
+
+.wallpaper-thumbnail:hover {
+    background: none;
+}
+
+.wallpaper-thumbnail image,
+.wallpaper-thumbnail picture {
+    border-radius: 6px;
+    min-width: 160px;
+    min-height: 120px;
+    background: none;
+}
+
+.wallpaper-thumbnail image:hover,
+.wallpaper-thumbnail picture:hover {
+    background: none;
+}
+
+/* Slideshow icon */
+.slideshow-icon {
+    color: white;
+    -gtk-icon-shadow: 0 1px 2px rgba(0, 0, 0, 0.33);
+    margin: 8px;
+}
+
+/* Selected check - with smooth transition */
+.selected-check {
+    color: @accent_fg_color;
+    background: @accent_bg_color;
+    border-radius: 100px;
+    padding: 2px;
+    opacity: 0;
+    margin: 6px;
+    transition: opacity 200ms;
+}
+
+flowboxchild.active-item .selected-check {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   LIVE WALLPAPER COMPONENT STYLES
+   ========================================================================== */
+
+/* LiveWallpaperSourceRow Component Styles */
+.wallpaper-preview {
+    min-width: 60px;
+    min-height: 40px;
+    border-radius: 6px;
+}
+
+.wallpaper-preview:hover {
+    box-shadow: 0 2px 6px alpha(@shade_color, 0.15);
+    border-color: alpha(@borders, 0.6);
+}
+
+/* Preview Image States */
+.wallpaper-preview.loading {
+    opacity: 0.6;
+    background: alpha(@accent_color, 0.08);
+}
+
+.wallpaper-preview.loaded {
+    opacity: 1;
+}
+
+.wallpaper-preview.fallback {
+    opacity: 0.5;
+    background: alpha(@bg_color, 0.15);
+    border: 2px dashed alpha(@borders, 0.4);
+}
+
+/* Action Button States */
+.action-button {
+    transition: background 200ms;
+}
+
+.action-button.play {
+    background: alpha(@accent_color, 0.1);
+    color: @accent_color;
+    border: 1px solid alpha(@accent_color, 0.3);
+}
+
+.action-button.play:hover {
+    background: alpha(@accent_color, 0.2);
+}
+
+.action-button.download {
+    background: alpha(@blue_3, 0.1);
+    color: @blue_3;
+    border: 1px solid alpha(@blue_3, 0.3);
+}
+
+.action-button.download:hover {
+    background: alpha(@blue_3, 0.2);
+}
+
+.action-button.error {
+    background: alpha(@error_color, 0.1);
+    color: @error_color;
+    border: 1px solid alpha(@error_color, 0.3);
+}
+
+.action-button.error:hover {
+    background: alpha(@error_color, 0.2);
+}
+
+/* Status Icon Colors */
+.status-icon.loading {
+    color: alpha(@fg_color, 0.6);
+}
+
+.status-icon.success {
+    color: @success_color;
+}
+
+.status-icon.error {
+    color: @error_color;
+}
+
+/* Hover Effects */
+.live-wallpaper-source-row:hover .action-button {
+    opacity: 1;
+}
+
+.live-wallpaper-source-row .action-button {
+    opacity: 0.8;
+    transition: opacity 200ms;
+}
+
+/* Checkbox Styling */
+.live-wallpaper-source-row checkbutton {
+    margin-right: 8px;
+}
+
+.live-wallpaper-source-row checkbutton:checked {
+    color: @accent_color;
+}
+
+/* ==========================================================================
+   UTILITY CLASSES
+   ========================================================================== */
+
+/* Success color utility */
+.success {
+    color: @success_color;
+}
+
+/* Error color utility */
+.error {
+    color: @error_color;
+}
+
+/* Error row styling - light red background */
+.error-row {
+    background-color: alpha(@error_color, 0.08);
+    border-left: 3px solid @error_color;
+}
+
+.error-row:hover {
+    background-color: alpha(@error_color, 0.12);
+}
+
+/* ==========================================================================
+   LIVE WALLPAPER THUMBNAIL OVERRIDE
+   ========================================================================== */
+/* Override wallpaper-thumbnail for live wallpapers - FORCE FIXED SIZE */
+.live-wallpaper-source-row .wallpaper-thumbnail {
+    min-width: 60px;
+    min-height: 40px;
+}
+
+.live-wallpaper-source-row .wallpaper-thumbnail picture {
+    min-width: 60px;
+    min-height: 40px;
+}
+
+.live-wallpaper-source-row .wallpaper-thumbnail image {
+    min-width: 60px;
+    min-height: 40px;
+}
+
+/* Live wallpaper row content alignment */
+.live-wallpaper-source-row {
+    min-height: 70px;
+}
+
+/* Title and subtitle alignment */
+.live-wallpaper-source-row .title {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.live-wallpaper-source-row .subtitle {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   WALLPAPER PREVIEW DIALOG STYLES
+   ========================================================================== */
+
+/* Preview dialog styling */
+.preview-image-large {
+    border-radius: 12px;
+    box-shadow: 0 4px 16px alpha(@shade_color, 0.15);
+}
+
+/* Info panel styling */
+.info-panel {
+    background-color: alpha(@card_bg_color, 0.5);
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid alpha(@borders, 0.1);
+}
+
+/* Loading spinner styling */
+.loading-spinner {
+    color: @accent_color;
+}
+
+/* Error styling */
+.error-icon {
+    color: @error_color;
+    opacity: 0.8;
+}
+
+.error-text {
+    color: @error_color;
+}
+
+/* Preview button styling */
+.preview-button {
+    background: alpha(@accent_color, 0.1);
+    color: @accent_color;
+    border: 1px solid alpha(@accent_color, 0.3);
+}
+
+.preview-button:hover {
+    background: alpha(@accent_color, 0.2);
+}

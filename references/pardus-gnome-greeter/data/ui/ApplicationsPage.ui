@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <template class="ApplicationsPage" parent="AdwPreferencesPage">
+    <property name="title" translatable="yes">Applications</property>
+    <property name="icon-name">view-app-grid-symbolic</property>
+    <child>
+      <object class="AdwPreferencesGroup">
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">24</property>
+            <property name="margin-top">40</property>
+            <property name="margin-bottom">40</property>
+            <property name="margin-start">20</property>
+            <property name="margin-end">20</property>
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            
+            
+            <property name="vexpand">true</property>
+            
+            <!-- Pardus Software Center Image -->
+            <child>
+              <object class="GtkPicture">
+                <property name="file">resource:///tr/org/pardus/pardus-gnome-greeter/assets/pardus-software-center.png</property>
+                <property name="halign">center</property>
+                <property name="can-shrink">true</property>
+                <property name="width-request">200</property>
+                <property name="height-request">200</property>
+              </object>
+            </child>
+            
+            <!-- Title Label -->
+            <child>
+              <object class="GtkLabel">
+                <property name="label" translatable="yes">Pardus Software Center Renewed</property>
+                <property name="halign">center</property>
+                <property name="justify">center</property>
+                <style>
+                  <class name="title-1"/>
+                </style>
+              </object>
+            </child>
+
+            <!-- Description Label -->
+            <child>
+              <object class="GtkLabel">
+                <property name="label" translatable="yes">Access hundreds of applications with the renewed interface.</property>
+                <property name="halign">center</property>
+                <property name="justify">center</property>
+                <property name="wrap">true</property>
+                <property name="wrap-mode">word-char</property>
+                <property name="max-width-chars">60</property>
+                <style>
+                  <class name="dim-label"/>
+                </style>
+              </object>
+            </child>
+            
+            <!-- Open Store Button -->
+            <child>
+              <object class="GtkButton">
+                <property name="halign">center</property>
+                <style>
+                    <class name="flat"/>
+                </style>
+                <signal name="clicked" handler="on_open_store_clicked"/>
+                <child>
+                  <object class="GtkBox">
+                    <property name="orientation">horizontal</property>
+                    <property name="spacing">8</property>
+                    <property name="halign">center</property>
+                    
+                    <!-- Store Icon -->
+                    <child>
+                      <object class="GtkImage">
+                        <property name="icon-name">adw-external-link-symbolic</property>
+                        <property name="pixel-size">16</property>
+                        <style>
+                             <class name="accent"/>
+                        </style>
+                      </object>
+                    </child>
+                    
+                    <!-- Button Label -->
+                    <child>
+                      <object class="GtkLabel">
+                        <property name="label" translatable="yes">Go to Store</property>
+                        <style>
+                             <class name="accent"/>
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface> 

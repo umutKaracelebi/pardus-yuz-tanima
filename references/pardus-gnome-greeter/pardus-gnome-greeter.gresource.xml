@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/tr/org/pardus/pardus-gnome-greeter">
+    <!-- UI Files -->
+    <file>ui/MainWindow.ui</file>
+    <file>ui/WelcomePage.ui</file>
+    <file>ui/LayoutPage.ui</file>
+    <file>ui/ThemePage.ui</file>
+    <file>ui/WallpaperPage.ui</file>
+    <file>ui/DisplayPage.ui</file>
+    <file>ui/ExtensionPage.ui</file>
+    <file>ui/ApplicationsPage.ui</file>
+    <file>ui/TimePage.ui</file>
+    <file>ui/OutroPage.ui</file>
+    <file>ui/FaceAuthPage.ui</file>
+    <file>ui/components/ExtensionCard.ui</file>
+    <file>ui/components/WallpaperThumbnail.ui</file>
+    
+    <!-- CSS Files -->
+    <file>css/style.css</file>
+    <file>css/header.css</file>
+    <file>css/sliders.css</file>
+    <file>css/cards.css</file>
+    <file>css/accent.css</file>
+    <file>css/wallpaper.css</file>
+    <file>css/extensions.css</file>
+    <file>css/layout.css</file>
+    <file>css/welcome.css</file>
+    <file>css/face-auth.css</file>
+    <file>css/time.css</file>
+    
+    <!-- JSON Files -->
+    <file>json/custom_shortcuts.json</file>
+    <file>json/extensions.json</file>
+    <file>json/layout_config.json</file>
+    <file>json/links.json</file>
+    <file>json/shortcuts.json</file>
+    <file>json/social_media.json</file>
+    <file>json/icon_themes.json</file>
+    
+    <!-- General Assets -->
+    <file>assets/logo.svg</file>
+    <file>assets/banner.png</file>
+    <file>assets/pardus-software-center.png</file>
+    <file>assets/outro.png</file>
+    <file>assets/cursor.svg</file>
+    <file>assets/discord.svg</file>
+    <file>assets/medium.svg</file>
+    <file>assets/pardus-software.svg</file>
+    
+    <!-- Extension Assets -->
+    <file>assets/extensions/annoyance-screenshot.png</file>
+    <file>assets/extensions/battery-screenshot.png</file>
+    <file>assets/extensions/battery-icon.svg</file>
+    <file>assets/extensions/caffeine-screenshot.png</file>
+    <file>assets/extensions/caffeine-icon.png</file>
+    <file>assets/extensions/clipboard-screenshot.png</file>
+    <file>assets/extensions/clipboard-icon.png</file>
+    <file>assets/extensions/drive-menu-screenshot.png</file>
+    <file>assets/extensions/drive-menu-icon.png</file>
+    <file>assets/extensions/system-monitor-screenshot.png</file>
+    <file>assets/extensions/system-monitor-logo.png</file>
+    
+    <!-- Layout Assets -->
+    <file>assets/layouts/layout-10.gif</file>
+    <file>assets/layouts/layout-gnome.gif</file>
+    <file>assets/layouts/layout-mac.gif</file>
+    <file>assets/layouts/layout-pardus.gif</file>
+    <file>assets/layouts/layout-ubuntu.gif</file>
+    <file>assets/layouts/layout-xp.gif</file>
+    <file>assets/layouts/layout-10.svg</file>
+    <file>assets/layouts/layout-gnome.svg</file>
+    <file>assets/layouts/layout-mac.svg</file>
+    <file>assets/layouts/layout-pardus.svg</file>
+    <file>assets/layouts/layout-ubuntu.svg</file>
+    <file>assets/layouts/layout-xp.svg</file>
+    
+    <!-- Social Media Assets -->
+    <file>assets/social-media/facebook.svg</file>
+    <file>assets/social-media/github.svg</file>
+    <file>assets/social-media/linkedin.svg</file>
+    <file>assets/social-media/twitter.svg</file>
+    <file>assets/social-media/youtube.svg</file>
+    
+    <!-- Theme Assets -->
+    <file>assets/themes/theme-dark.png</file>
+    <file>assets/themes/theme-light.png</file>
+    
+    <!-- Screenshot Assets -->
+    <file>assets/screenshots/ss1.png</file>
+    <file>assets/screenshots/ss2.png</file>
+    <file>assets/screenshots/ss3.png</file>
+    <file>assets/screenshots/ss4.png</file>
+    <file>assets/screenshots/ss5.png</file>
+    <file>assets/screenshots/ss6.png</file>
+    <file>assets/screenshots/ss7.png</file>
+    <file>assets/screenshots/ss8.png</file>
+
+    <!-- Icon Assets -->
+    <file>icons/github-symbolic.svg</file>
+    <file>icons/linkedin-symbolic.svg</file>
+    <file>icons/x-symbolic.svg</file>
+    <file>icons/youtube-symbolic.svg</file>
+    <file>icons/facebook-symbolic.svg</file>
+    <file>icons/home-symbolic.svg</file>
+    <file>icons/document-symbolic.svg</file>
+    <file>icons/community-symbolic.svg</file>
+    <file>icons/forum-symbolic.svg</file>
+    <file>assets/icon-themes/gnome-default.svg</file>
+    <file>assets/icon-themes/pardus-brown.svg</file>
+    <file>assets/icon-themes/pardus-default.svg</file>
+    <file>assets/icon-themes/pardus-gray.svg</file>
+  </gresource>
+</gresources> 

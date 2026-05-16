@@ -1,0 +1,49 @@
+/* ── Yüz Tanıma Sayfası Stilleri ── */
+
+.face-auth-container {
+    margin: 12px;
+}
+
+.face-auth-header-icon {
+    opacity: 0.7;
+    margin-bottom: 4px;
+    color: @accent_color;
+}
+
+.face-auth-camera-frame {
+    border-radius: 16px;
+    min-width: 320px;
+    min-height: 240px;
+    border: 2px solid alpha(@accent_color, 0.3);
+}
+
+.face-auth-camera-preview {
+    min-width: 320px;
+    min-height: 240px;
+    border-radius: 14px;
+}
+
+.face-auth-overlay-label {
+    background-color: alpha(black, 0.6);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.face-auth-status-label {
+    font-weight: 500;
+}
+
+.face-auth-status-success {
+    color: @success_color;
+}
+
+.face-auth-status-error {
+    color: @error_color;
+}
+
+.face-auth-status-info {
+    color: @accent_color;
+}

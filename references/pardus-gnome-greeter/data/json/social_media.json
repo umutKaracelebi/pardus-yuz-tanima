@@ -1,0 +1,22 @@
+[
+    {
+        "img": "github.svg",
+        "url": "https://github.com/pardus"
+    },
+    {
+        "img": "linkedin.svg",
+        "url": "https://www.linkedin.com/company/pardus"
+    },
+    {
+        "img": "icons/x-symbolic.svg",
+        "url": "https://x.com/PardusKurumsal"
+    },
+    {
+        "img": "youtube.svg",
+        "url": "https://www.youtube.com/channel/UC_e_SpvBKd3Us12jtZ1xrgg"
+    },
+    {
+        "img": "facebook.svg",
+        "url": "https://www.facebook.com/PardusKurumsal"
+    }
+]

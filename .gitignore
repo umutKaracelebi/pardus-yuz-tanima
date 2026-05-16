@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.pkl
+/references/pardus-gnome-greeter/.git/
+/references/pardus-lightdm-greeter/.git/
+/references/pardus-welcome/.git/
+*.gresource
+/tmp/

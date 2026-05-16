@@ -1,0 +1,11 @@
+/* Import all CSS modules */
+@import url("header.css");
+@import url("sliders.css");
+@import url("cards.css");
+@import url("accent.css");
+@import url("wallpaper.css");
+@import url("extensions.css");
+@import url("layout.css");
+@import url("welcome.css");
+@import url("face-auth.css");
+@import url("time.css");
